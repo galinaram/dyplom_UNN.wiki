@@ -36,12 +36,12 @@ def calculate_w(omega, params)
 def compute_stability_boundary(params, omega_min, omega_range, step)
 ```
 
-2. interface.py - Управление интерфейсом
+### 2. interface.py - Управление интерфейсом
 ```python
 # Создание и управление GUI
 def run_interface()
 ```
-3. plotter.py - Визуализация
+### 3. plotter.py - Визуализация
 ```python
 # Построение графика устойчивости
 def plot_stability_boundary(real_values, imag_values)
