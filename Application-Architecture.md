@@ -1,7 +1,3 @@
-
-## 💻 **Application-Architecture** - Архитектура приложения
-
-```markdown
 # 💻 Архитектура приложения
 
 ## Структура проекта
@@ -48,7 +44,7 @@ def plot_stability_boundary(real_values, imag_values)
 ```
 
 ## Взаимодействие компонентов
-```text
+```mermaid
 graph TB
     A[Пользователь] --> B[Tkinter GUI]
     B --> C[ParamsTab - Ввод параметров]
