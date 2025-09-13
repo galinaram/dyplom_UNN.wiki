@@ -52,11 +52,10 @@ graph TB
     C --> E[Compute Module]
     D --> E
     E --> F[Расчет sigma]
-    E --> G[Расчет W(ω)]
+    E --> G[Расчет W omega]
     E --> H[Построение D-разбиения]
     H --> I[Matplotlib Visualization]
     I --> J[Анализ устойчивости]
-```
 
 ## Классы данных
 
